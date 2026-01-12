@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+*.pth
+*.pkl
+
+# Archives
+weatherprediction.zip
+*.zip
+*.tar.gz
+*.rar
+
+# Large Data Files
+data/NYC/npy2018_data_1hour.npy
+data/NYC/npy2019_data_1hour.npy
+
